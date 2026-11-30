@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-11-29 09:01:40
+// 自动生成于 2026-11-30 10:12:11
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -34,75 +34,84 @@ const NEWS_DATA = {
   news: [
     {
         "id": "news-001",
-        "category": "ai",
-        "date": "2026-11-29",
-        "title": "日本拟修改人工智能法：要求企业防范 AI 失控，违者将受处罚",
-        "summary": "日本政府日前敲定了《人工智能法》修正案的概要。修正案的核心内容是对开发和运营高性能 AI 的企业，强制要求采取安全保障措施并报告重大事故，对不遵守者新设处罚规则，此举旨在应对 AI 出现偏离预期的失控等威胁。",
+        "category": "xiaomi",
+        "date": "2026-11-30",
+        "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持",
+        "summary": "小米今日发布并开源 4B 多模态模型 Xiaomi-Lens-0。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/152.htm"
+        "link": "https://www.ithome.com/1/034/580.htm"
     },
     {
         "id": "news-002",
-        "category": "ai",
-        "date": "2026-11-29",
-        "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
-        "summary": "11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。",
+        "category": "xiaomi",
+        "date": "2026-11-30",
+        "title": "ColorOS 17 十二月升级适配计划公布，覆盖 OPPO、一加、真我",
+        "summary": "ColorOS 官方今日公布 ColorOS 17 2026 年 12 月升级适配计划，覆盖 OPPO、一加、真我三个品牌共 30 款机型。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/150.htm"
+        "link": "https://www.ithome.com/1/034/540.htm"
     },
     {
         "id": "news-003",
         "category": "ai",
-        "date": "2026-11-29",
-        "title": "谷歌 DeepMind：AI 自我改进推动近期模型能力跃升，Gemini 4 Neon 创单日使用量新高",
-        "summary": "谷歌 DeepMind 负责人科雷 · 卡武库奥卢（Koray Kavukcuoglu）在接受英国《金融时报》专访时表示，DeepMind 近期模型能力跃升与发布节奏加快，得益于递归式自我改进技术（IT之家注：即允许 AI 系统自我升级的...。",
+        "date": "2026-11-30",
+        "title": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私",
+        "summary": "高通近日披露一项面向全球六大市场、1.2 万名可穿戴设备现有及潜在用户的调研结果。IT之家注意到，调研数近 60% 的可穿戴设备用户每周使用 AI，超 70% 的智能眼镜用户表示日常经常使用 AI。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/132.htm"
+        "link": "https://www.ithome.com/1/034/635.htm"
     },
     {
         "id": "news-004",
-        "category": "display",
-        "date": "2026-11-29",
-        "title": "优派“VA32B09M”显示器开售：31.5 英寸 1080P 75Hz，1110 元",
-        "summary": "优派“VA32B09M”显示器现已开售，标价 1110 元，政府补贴到手价 999 元。",
+        "category": "ai",
+        "date": "2026-11-30",
+        "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
+        "summary": "知情人士透露，联发科正与多家银行洽谈一笔约 450 亿新台币（IT之家注：现汇率约合 91.03 亿元人民币）的银团贷款。谈判仍在进行中，细节可能会发生变化。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/156.htm"
+        "link": "https://www.ithome.com/1/034/585.htm"
     },
     {
         "id": "news-005",
-        "category": "display",
-        "date": "2026-11-29",
-        "title": "达尔优 Cool68 V2 磁轴键盘 12 月 1 日开售：创新 68.1 配列，349 元起",
-        "summary": "达尔优公布 Cool68 V2 高性能磁轴键盘的预热信息，该键盘将于 12 月 1 日 20:00 正式开售，京东平台显示 349 元起。Cool68 V2 采用“创新 68.1 配列”，官方给出的说明是“68 的大小，75 的键位”。",
+        "category": "ai",
+        "date": "2026-11-30",
+        "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
+        "summary": "华为 Mate 90 系列手机已于 11 月 18 日率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版本升级，系统包大小约 10.31GB，带来了 AI 快捷栏等功能。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/154.htm"
+        "link": "https://www.ithome.com/1/034/583.htm"
     },
     {
         "id": "news-006",
         "category": "display",
-        "date": "2026-11-29",
-        "title": "南极海冰面积四周锐减 50 万平方英里，创历史新低",
-        "summary": "11 月 27 日周五发布的一份报告显示，2026 年 10 月，南极海冰面积减少约 50 万平方英里，创下历史新低。",
+        "date": "2026-11-30",
+        "title": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统",
+        "summary": "博主 @搞机阿森 今日曝光了麦芒 50 的预热海报。根新机将在 12 月 3 日发布。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/073.htm"
+        "link": "https://www.ithome.com/1/034/633.htm"
     },
     {
         "id": "news-007",
-        "category": "ai",
-        "date": "2026-11-29",
-        "title": "Telegram CEO 杜罗夫敦促苹果用户尽快更新 iOS 系统，称网络攻击风险正在扩大",
-        "summary": "Telegram 创始人兼 CEO 帕维尔 · 杜罗夫前天在 X 平台发文称，他们正在向所有旧版苹果 iOS 系统用户发送警告，敦促这些用户尽快更新系统，并警告称“你的 iOS 版本哪怕只落后一点，所有数仅仅打开一个网站，你的设备就可能被...。",
+        "category": "display",
+        "date": "2026-11-30",
+        "title": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限",
+        "summary": "台媒《工商时报》本月 27 日报道称，芯片设计服务企业创意电子 (GUC) 在台积电 (TSMC) 3nm 产能配额有限的情况下优先支持数导致 Tesla（特斯拉）的 AI5 前期供给受限。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/153.htm"
+        "link": "https://www.ithome.com/1/034/599.htm"
     },
     {
         "id": "news-008",
-        "category": "ai",
-        "date": "2026-11-29",
-        "title": "中国汽车出口量明年预计达 1500 万辆，现代物流子公司格罗唯视加快扩充船队",
-        "summary": "随着中国汽车出口量预计明年将达到 1500 万辆，韩国现代汽车集团物流子公司 —— 现代格罗唯视（现代物流有限公司）正加快大型汽车运输船扩充步伐，船队规模增长速度远快于原定中长期计划。",
+        "category": "display",
+        "date": "2026-11-30",
+        "title": "技嘉在 2026 年推出英特尔 LGA1150 主板改款 H81M-H M.2 (Rev. 1.1/1.2)",
+        "summary": "技嘉 (GIGABYTE) 官网显示，该企业在近期推出了一款英特尔 Socket FCLGA1150 平台的主板改款 H81M-H M.2 (Rev. 1.1/1.2)。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/151.htm"
+        "link": "https://www.ithome.com/1/034/573.htm"
+    },
+    {
+        "id": "news-009",
+        "category": "stock",
+        "date": "2026-11-30",
+        "title": "上市 21 年来首次，百度拟启动现金分红",
+        "summary": "百度今日在港交所发布公告，公司董事会将于 2026 年 12 月 10 日召开会议，审议首次现金股息相关事项。公告称，董事会正考虑宣派及派付本公司首次现金股息，以进一步提升股东回报；倘董事会决定进行，宣派股息将以董事会决议案方式批准。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/034/449.htm"
     }
 ]
 };
