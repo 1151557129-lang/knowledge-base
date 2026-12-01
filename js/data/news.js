@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-11-30 10:12:11
+// 自动生成于 2026-12-01 17:45:35
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,83 +35,110 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-11-30",
-        "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持",
-        "summary": "小米今日发布并开源 4B 多模态模型 Xiaomi-Lens-0。",
+        "date": "2026-12-01",
+        "title": "2026 年 11 月汽车销量 / 交付榜出炉：比亚迪重回 50 万辆稳居榜首，小米月销继续保持 5 万辆",
+        "summary": "2026 年 11 月汽车销量 / 交付数比亚迪单月销量重回 50 万辆，以 500,170 辆的成绩继续稳坐头把交椅；上汽集团凭 439,097 辆的销量位居亚军；吉利汽车控股则以 312,237 辆拿下第三。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/580.htm"
+        "link": "https://www.ithome.com/1/035/353.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-11-30",
-        "title": "ColorOS 17 十二月升级适配计划公布，覆盖 OPPO、一加、真我",
-        "summary": "ColorOS 官方今日公布 ColorOS 17 2026 年 12 月升级适配计划，覆盖 OPPO、一加、真我三个品牌共 30 款机型。",
+        "date": "2026-12-01",
+        "title": "小米多款产品调价：REDMI Turbo 5 标准版累计已从 1999 元涨至 3299 元起",
+        "summary": "经用户反馈，小米 REDMI Turbo 5 系列今日开启新一轮价格调整。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/540.htm"
+        "link": "https://www.ithome.com/1/035/346.htm"
     },
     {
         "id": "news-003",
-        "category": "ai",
-        "date": "2026-11-30",
-        "title": "高通调研：超七成智能眼镜用户经常使用 AI，近六成关注隐私",
-        "summary": "高通近日披露一项面向全球六大市场、1.2 万名可穿戴设备现有及潜在用户的调研结果。IT之家注意到，调研数近 60% 的可穿戴设备用户每周使用 AI，超 70% 的智能眼镜用户表示日常经常使用 AI。",
+        "category": "xiaomi",
+        "date": "2026-12-01",
+        "title": "OPPO 笔记升级计划公布：覆盖 Pad 5 Pro、一加平板 3 Pro 等，本月中旬开推",
+        "summary": "OPPO（含一加、真我）智能终端设备操作系统官方微博今日宣布，在 OPPO Pad Air6 上的 OPPO 笔记，即将登陆更多平板，含 OPPO Pad 5 Pro、一加平板 3 Pro 等，本月中旬起陆续开启推送。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/635.htm"
+        "link": "https://www.ithome.com/1/035/333.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-11-30",
-        "title": "消息称联发科拟筹集 450 亿新台币贷款，配合多家大型科技企业自行开发 AI 芯片需求",
-        "summary": "知情人士透露，联发科正与多家银行洽谈一笔约 450 亿新台币（IT之家注：现汇率约合 91.03 亿元人民币）的银团贷款。谈判仍在进行中，细节可能会发生变化。",
+        "date": "2026-12-01",
+        "title": "英伟达 CEO 黄仁勋：公司遵守美国出口管制，承诺 Megaspeed 未向中国转运芯片",
+        "summary": "当地时间 12 月 1 日，英伟达 CEO 黄仁勋向美国国会提交书面声明，否认新加坡云计算公司 Megaspeed 将英伟达芯片转运至中国。黄仁勋表示，他在与黄乐（Alice Huang）交往期间不认为自己曾向对方泄露英伟达敏感或机密信息。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/585.htm"
+        "link": "https://www.ithome.com/1/035/371.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-11-30",
-        "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
-        "summary": "华为 Mate 90 系列手机已于 11 月 18 日率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版本升级，系统包大小约 10.31GB，带来了 AI 快捷栏等功能。",
+        "date": "2026-12-01",
+        "title": "上下水版 2999 → 799 元：科沃斯全能基站扫拖机器人“地宝 mini2”直降",
+        "summary": "科沃斯 2025 年 4 月发布了科沃斯地宝 mini 2，水箱版定价 2199 元，上下水版定价 2999 元。今日上下水版按下方步骤下单，仅需 799 元入手好价。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/583.htm"
+        "link": "https://www.ithome.com/1/035/352.htm"
     },
     {
         "id": "news-006",
-        "category": "display",
-        "date": "2026-11-30",
-        "title": "“HUAWEI”回归！麦芒 50 新机海报曝光，搭载麒麟 8020 芯片 + HarmonyOS 系统",
-        "summary": "博主 @搞机阿森 今日曝光了麦芒 50 的预热海报。根新机将在 12 月 3 日发布。",
+        "category": "ai",
+        "date": "2026-12-01",
+        "title": "梅赛德斯-奔驰与 Meta 达成战略合作，将 AI 眼镜融入汽车数字化体验",
+        "summary": "梅赛德斯-奔驰今日宣布与 Meta 达成战略合作，将 AI 眼镜体验整合至奔驰汽车。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/633.htm"
+        "link": "https://www.ithome.com/1/035/348.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-11-30",
-        "title": "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉 AI5 前期供给受限",
-        "summary": "台媒《工商时报》本月 27 日报道称，芯片设计服务企业创意电子 (GUC) 在台积电 (TSMC) 3nm 产能配额有限的情况下优先支持数导致 Tesla（特斯拉）的 AI5 前期供给受限。",
+        "date": "2026-12-01",
+        "title": "法国量子计算公司 Quandela 融资 1.3 亿欧元，加速欧洲量子芯片量产",
+        "summary": "法国量子计算公司 Quandela 现已成功融资 1.3 亿欧元（IT之家注：现汇率约合 9.44 亿元人民币），计划扩大其在法国和德国的半导体组件生产规模，并推进容错量子计算机的研发。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/599.htm"
+        "link": "https://www.ithome.com/1/035/324.htm"
     },
     {
         "id": "news-008",
         "category": "display",
-        "date": "2026-11-30",
-        "title": "技嘉在 2026 年推出英特尔 LGA1150 主板改款 H81M-H M.2 (Rev. 1.1/1.2)",
-        "summary": "技嘉 (GIGABYTE) 官网显示，该企业在近期推出了一款英特尔 Socket FCLGA1150 平台的主板改款 H81M-H M.2 (Rev. 1.1/1.2)。",
+        "date": "2026-12-01",
+        "title": "2K 75Hz 到手价 499 元：优派“VA24B11-2K”23.8 英寸显示器发售（国补后 474.5 元）",
+        "summary": "优派现已在京东上架“VA24B11-2K”23.8 英寸显示器，该机主打 2K 75Hz，定价为 499 元，部分地区国补后低至 474.5 元。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/573.htm"
+        "link": "https://www.ithome.com/1/035/322.htm"
     },
     {
         "id": "news-009",
-        "category": "stock",
-        "date": "2026-11-30",
-        "title": "上市 21 年来首次，百度拟启动现金分红",
-        "summary": "百度今日在港交所发布公告，公司董事会将于 2026 年 12 月 10 日召开会议，审议首次现金股息相关事项。公告称，董事会正考虑宣派及派付本公司首次现金股息，以进一步提升股东回报；倘董事会决定进行，宣派股息将以董事会决议案方式批准。",
+        "category": "display",
+        "date": "2026-12-01",
+        "title": "KDE Plasma 6.8.4 桌面环境发布，修复图形、HDR 和电源管理问题",
+        "summary": "KDE Plasma 6.8.4 桌面环境现已发布，本次更新修复了多项与图形显示相关的错误、电源管理、显示器唤醒问题，以及关闭 HDR 后屏幕亮度无法正确恢复的问题。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/034/449.htm"
+        "link": "https://www.ithome.com/1/035/294.htm"
+    },
+    {
+        "id": "news-010",
+        "category": "stock",
+        "date": "2026-12-01",
+        "title": "蔚来李斌：2027 年部分核心产品将全新升级，乐道品牌将推全新战略性车型",
+        "summary": "蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，2027 年蔚来品牌 ET5T、ES6 等核心产品将迎来全新升级，乐道品牌将推出全新战略性车型。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/035/337.htm"
+    },
+    {
+        "id": "news-011",
+        "category": "stock",
+        "date": "2026-12-01",
+        "title": "蔚来李斌：明年四季度新能源渗透率有望突破 80%",
+        "summary": "蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上预判，明年四季度新能源渗透率有望突破 80%，其中纯电在新能源里的占比也将超过 80%，对应纯电在乘用车整体渗透率有望接近三分之二。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/035/331.htm"
+    },
+    {
+        "id": "news-012",
+        "category": "stock",
+        "date": "2026-12-01",
+        "title": "李斌：吉利体系后续将推出适配蔚来技术标准的换电车型",
+        "summary": "蔚来创始人、董事长、CEO 李斌在 2026 年三季度财报电话会上表示，9 月底蔚来和吉利达成充换电领域全面战略合作协议，双方将在技术、运营、资本层面深度合作。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/035/329.htm"
     }
 ]
 };
