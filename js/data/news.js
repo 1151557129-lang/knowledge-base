@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-02 23:01:14
+// 自动生成于 2026-12-04 02:16:54
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,83 +35,83 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-02",
-        "title": "小米科技盛会米粉招募开启，届时有望发布 Xiaomi 18 标准版手机",
-        "summary": "小米社区今日宣布，将邀请 500 位米粉在北京相见，参与小米科技盛会。根即日起至 12 月 8 日，用户可报名参与活动。",
+        "date": "2026-12-04",
+        "title": "华为最薄智能手表 WATCH Air 首销：6.9 毫米超薄机身，2499 元起（国补后 2124.2 元起）",
+        "summary": "华为旗下超薄智能手表华为 WATCH Air 将于今天 10:08 正式发售。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/036/044.htm"
+        "link": "https://www.ithome.com/1/036/745.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-12-02",
-        "title": "小米 YU7 全新配色「靛石绿」实车亮相广州车展，12 月选装限时免费",
-        "summary": "小米汽车昨日宣布，新一代 SU7 选配率超高、备受喜爱的「靛石绿」，12 月正式上线小米 YU7。小米汽车的 CMF 设计师说：“它不追求第一眼的夺目，属于那些享受色彩、又偏爱低调内敛的人群。",
+        "date": "2026-12-03",
+        "title": "IT早报 1204：苹果 iOS 输入法惊现“文字恐怖谷”；小米 18 标准版真机外观首曝；微信 iOS 版适配 iPhone Duo；国产大众 CC 停产...",
+        "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 4 日星期五，今天的重要科技资讯有：1. 苹果 iOS 输入法“文字恐怖谷”引热议，打出“学校”自动联想“贵阳市”IT之家发现，苹果 iCloud 在中国大陆由云上贵州（云上艾珀（...。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/036/010.htm"
+        "link": "https://www.ithome.com/1/036/702.htm"
     },
     {
         "id": "news-003",
-        "category": "xiaomi",
-        "date": "2026-12-02",
-        "title": "OPPO 海外推出 Pad 6 F 平板：12.6 英寸 90Hz LCD 屏幕，支持 4G 网络",
-        "summary": "OPPO 现已在海外市场推出 Pad 6 F 平板电脑，采用 12.6 英寸屏幕，支持 4G 网络，售价暂未公布。",
+        "category": "ai",
+        "date": "2026-12-04",
+        "title": "JPR 报告 2026Q3 全球桌面独显出货量：AMD 蚕食英伟达份额，环比涨 0.65 个百分点",
+        "summary": "市场调查机构 Jon Peddie Research 于 11 月 30 日发布博文，报道称 2026 年第三季度全球桌面独立显卡出货量为 1,120 万块，同比下降 6.6%、环比下降 9.9%。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/035/998.htm"
+        "link": "https://www.ithome.com/1/036/748.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-02",
-        "title": "黄仁勋“突袭”现身英伟达 GTC 大会：身着 Dior 夹克，调侃“两周没见到英伟达了”",
-        "summary": "CNBC 最新报道，在美国当地时间 12 月 2 日在华盛顿召开的 GTC 开发者大会上，英伟达首席执行官黄仁勋意外登台亮相。这是他近期首次公开露面并发表讲话，现场约 600 名开发者、员工及合作伙伴以掌声和欢呼迎接他的出现。",
+        "date": "2026-12-04",
+        "title": "AMD 发布适用于 Polaris / Vega GPU 的 26.12.1 驱动，修复异常写入问题",
+        "summary": "AMD 现已发布针对 Polaris (GCN 4.0)、Vega (GCN 5.0) 架构 GPU 的 AMD Software: Adrenalin Edition 26.12.1 驱动程序。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/036/057.htm"
+        "link": "https://www.ithome.com/1/036/746.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-12-02",
-        "title": "Perplexity 成功抵御 AI 驱动的网络攻击，还摸清了攻击者全套运作细节",
-        "summary": "Perplexity 公司在当地时间周三发布一份详尽的事件复盘报告称，11 月第一周，该公司抵御了一场持续不断、由 AI 加持的网络攻击。",
+        "date": "2026-12-04",
+        "title": "华为 Mate 90 Air 手机发售：薄至 6.58mm、麒麟 9020 处理器，4999 元起（国补后 4499 元起）",
+        "summary": "华为旗下 Mate 90 Air 手机将于今天 10:08 正式发售，新品主打大屏幕 + 轻薄设计，提供皓月银、玫瑰金、曜石黑三种配色，搭载麒麟 9020 处理器，售价 4999 元起，IT之家整理价格信息如下：12GB+256GB：49...。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/036/056.htm"
+        "link": "https://www.ithome.com/1/036/743.htm"
     },
     {
         "id": "news-006",
-        "category": "ai",
-        "date": "2026-12-02",
-        "title": "谷歌发布 Gemini 4 Live / Translate 模型：延迟大降，新增 2000+ 预设语音",
-        "summary": "谷歌正式推出 Gemini 4 Live 与 Gemini 4 Live Translate，两款模型基于前代产品迭代，大幅压低实时交互延迟，同时提升语音对话与实时翻译的自然度。",
+        "category": "display",
+        "date": "2026-12-04",
+        "title": "TCL 华星 2027 年 IJP OLED 显示器面板爆料：UHD 240Hz、QHD 500Hz 齐上",
+        "summary": "根TCL 华星计划在 2027 年面向消费级显示器市场投放多款新规格 IJP OLED 面板，丰富下游企业与消费者的选择。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/036/051.htm"
+        "link": "https://www.ithome.com/1/036/742.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-02",
-        "title": "0 点抢券 5499 → 4499 元：苹果 iPad mini 8 国补直降，无需教育优惠 + 以旧换新",
-        "summary": "苹果 iPad mini（A20 Pro）搭载 8.5 英寸 OLED 屏幕，比上一代薄了 14%，采用 A20 Pro 芯片，定价 5499 元起。",
+        "date": "2026-12-04",
+        "title": "消息称三星显示 2027 年新款 QD-OLED 显示器面板全面采用 RGB 条纹子像素排列",
+        "summary": "三星显示 (SDC) 计划在其 2027 年推出的所有新款 QD-OLED 显示器面板中均使用 RGB 条纹子像素排列。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/035/921.htm"
+        "link": "https://www.ithome.com/1/036/726.htm"
     },
     {
         "id": "news-008",
         "category": "display",
-        "date": "2026-12-02",
-        "title": "艺卓首款 ColorEdge 家族 OLED 显示器 CG3200X 搭载三星 QD-OLED 面板",
-        "summary": "三星显示昨天宣布，艺卓首款 ColorEdge 家族 OLED 显示器 CG3200X 搭载三星显示提供的 31.5 英寸 QD-OLED 面板。三星显示表示，公司已于今年 7 月量产这款 QD-OLED 面板，目前正在向艺卓供应。",
+        "date": "2026-12-03",
+        "title": "TechLife Pad X 平板电脑发布：11 英寸 90Hz LCD 面板、联发科 G100 芯片",
+        "summary": "制造商 TechLife 宣布推出一款 TechLife Pad X 安卓平板，该机配备一块 11 英寸 LCD 面板，定价为 12,999 菲律宾比索（IT之家注：现汇率约合 1,355 元人民币）。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/035/990.htm"
+        "link": "https://www.ithome.com/1/036/696.htm"
     },
     {
         "id": "news-009",
-        "category": "display",
-        "date": "2026-12-02",
-        "title": "机械革命推出无界 16 SE 至尊版：酷睿 i5-13420H、16+512GB 存储售 4499 元",
-        "summary": "机械革命新推出了一款无界 16 SE 至尊版，京东显示为 4499 元。",
+        "category": "stock",
+        "date": "2026-12-03",
+        "title": "消息称《GTA6》收入已超 50 亿美元，PS5 平台贡献超七成",
+        "summary": "Alinea Analytics 市场分析主管 Rhys Elliott 在 X 平台发文，透露《GTA6》营收已超过 50 亿美元（IT之家注：现汇率约合 333.75 亿元人民币），其中约 76.3% 来自 PS5。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/035/986.htm"
+        "link": "https://www.ithome.com/1/036/686.htm"
     }
 ]
 };
