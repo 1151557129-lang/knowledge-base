@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-05 09:28:59
+// 自动生成于 2026-12-06 09:09:02
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -34,93 +34,75 @@ const NEWS_DATA = {
   news: [
     {
         "id": "news-001",
-        "category": "xiaomi",
-        "date": "2026-12-05",
-        "title": "消息称欧加系明年新机尺寸丰富，阔直板、2K 超高刷新屏、7 英寸超大屏通通安排",
-        "summary": "博主 @数码闲聊站 今日爆料，欧加系（OPPO、一加）明年新机尺寸丰富，尺寸跨度从 6.32 英寸小屏一直到 7 英寸超大屏，不仅有阔直板，还有 2K 超高刷新屏。",
+        "category": "ai",
+        "date": "2026-12-06",
+        "title": "小鹏悠游 Robotaxi 本月正式对公众开放，获 L4 级自动驾驶示范运营资质",
+        "summary": "12 月 5 日，小鹏 12 周年司庆家年华在广州小鹏科技园举办，活动宣布「小鹏悠游」将于本月面向社会开放运营。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/496.htm"
+        "link": "https://www.ithome.com/1/037/713.htm"
     },
     {
         "id": "news-002",
-        "category": "xiaomi",
-        "date": "2026-12-05",
-        "title": "荣耀中国区人事调整：林林调任电商部长，“荣耀平板利用哥”接任全场景业务部部长",
-        "summary": "荣耀中国区出现人事调整，两位当事人今日已通过个人微博披露新职务。其已调任荣耀中国区全场景业务部部长，接替林林此前负责的工作。",
+        "category": "ai",
+        "date": "2026-12-06",
+        "title": "腾讯云：12 月 8 日 0 点对混元 3D 3.6&Texture 积分档位调整，标准、高清、8K 超清三档计费",
+        "summary": "12 月 6 日，腾讯云宣布，将在 2026 年 12 月 8 日 0 点对混元 3D 3.6（Hy3D 3.6）及混元 3D Texture（Hy3D Texture 3.6）相关接口的积分计费方式进行了梳理与优化。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/490.htm"
+        "link": "https://www.ithome.com/1/037/707.htm"
     },
     {
         "id": "news-003",
-        "category": "xiaomi",
-        "date": "2026-12-05",
-        "title": "“能当手机用的入门级平板”荣耀 X10 Note 曝光：7.45± 英寸 1080P LCD 屏，可插卡",
-        "summary": "有网友曝光了荣耀 X10 Note 平板，随后荣耀终端股份有限公司平板与 IOT 产品领域总经理 @荣耀平板利用哥 转发确认了这一新品。IT之家注意到，@荣耀平板利用哥 在评论区表示，这款新品没有 12GB 内存版本。",
+        "category": "ai",
+        "date": "2026-12-06",
+        "title": "滴滴自动驾驶宣布将获得 MUTUA 战略投资，推进自动驾驶服务在欧洲落地",
+        "summary": "12 月 4 日，滴滴自动驾驶宣布将获得 MUTUA 战略投资。在 MUTUA 的支持下，滴滴自动驾驶将稳步推进自动驾驶服务在欧洲落地。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/454.htm"
+        "link": "https://www.ithome.com/1/037/704.htm"
     },
     {
         "id": "news-004",
-        "category": "ai",
-        "date": "2026-12-05",
-        "title": "我国首台自研 4500 米级深海遥控潜水器：“海马”号水下机器人完成 1000 潜次作业任务",
-        "summary": "今天（12 月 5 日），我国首台自主研发的 4500 米级深海遥控潜水器“海马”号，圆满完成第 1000 潜次作业任务。",
+        "category": "display",
+        "date": "2026-12-06",
+        "title": "Purism 确认 RISC-V 智能手机 Librem 5 v2 升级进迭时空 K3 芯片，价格不变",
+        "summary": "自由软硬件制造商 Purism 当地时间本月 3 日宣布，其开发中的 RISC-V + Linux 智能手机 Librem 5 v2 将采用进迭时空 (SpacemiT) K3 芯片，定价保持 1,599 美元（IT之家注：现汇率约合 1...。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/491.htm"
+        "link": "https://www.ithome.com/1/037/705.htm"
     },
     {
         "id": "news-005",
-        "category": "ai",
-        "date": "2026-12-05",
-        "title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
-        "summary": "当地时间 12 月 3 日，《经济学人》发布了一篇对微软联合创始人比尔 · 盖茨的专访文章。",
+        "category": "display",
+        "date": "2026-12-06",
+        "title": "微星上线 MPG OLED 322URDY24 显示器，支持 UHD 240Hz / FHD 480Hz",
+        "summary": "微星 (MSI) 现已在其官网上线 MPG OLED 322URDY24 显示器。该型号基于 31.46\" 四层串联 WOLED 面板，覆盖 PureBlack 无雾度光学层，支持 UHD 240Hz / FHD 480Hz 双模切换。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/485.htm"
+        "link": "https://www.ithome.com/1/037/701.htm"
     },
     {
         "id": "news-006",
-        "category": "ai",
-        "date": "2026-12-05",
-        "title": "中国电信高管回应大模型生成“鹈鹕骑车”视频翻车：生成 3D 动画的稳定性确实存在一定问题，非常重视用户意见",
-        "summary": "在 2026 数智科技生态大会上，中电信人工智能科技有限公司（中国电信旗下公司）总经理何忠江回应了自研大模型 Xing4.1-Preview 生成“鹈鹕骑车”视频翻车一事，称非常重视每一个用户提的意见。",
+        "category": "display",
+        "date": "2026-12-06",
+        "title": "英伟达风波敲响警钟，SK 海力士与台积电谋求降低对其依赖",
+        "summary": "英伟达相关风波持续发酵，这件事也让 SK 海力士与台积电的风险浮出水面：两家芯片厂商很大一部分收入都仰仗这单一客户。IT之家注意到，英伟达是 SK 海力士和台积电最大客户，分别占到两家营收近两成。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/475.htm"
+        "link": "https://www.ithome.com/1/037/691.htm"
     },
     {
         "id": "news-007",
-        "category": "display",
-        "date": "2026-12-05",
-        "title": "优派 VX27G81-2K-8 27 英寸三模显示器开售：2K 280Hz Fast IPS，1099 元",
-        "summary": "优派现已推出 VX27G81-2K-8 三模显示器，售价 1099 元。",
+        "category": "ai",
+        "date": "2026-12-06",
+        "title": "179 元起：安钛克 NOVA 120 风扇国行开售，支持 PWM 三段调速",
+        "summary": "安钛克近日推出 NOVA 120 风扇国行版，该产品已在京东开售，该产品主打散热效能，由工业级 LCP 打造，使用 9 扇叶设计，单个装售价 179 元，三联包售价 359 元。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/488.htm"
+        "link": "https://www.ithome.com/1/037/714.htm"
     },
     {
         "id": "news-008",
-        "category": "display",
-        "date": "2026-12-05",
-        "title": "荣耀 X10 Note 更多规格曝光：7.5 英寸 LCD 屏、骁龙入门级 5G 芯片，本月发布",
-        "summary": "博主 @数码闲聊站 今日曝光荣耀 X10 Note 产品的部分规格，新品预计本月发布。",
+        "category": "ai",
+        "date": "2026-12-06",
+        "title": "16+512G 7999 → 3899 元：华为 Pura 80 Pro+ 新低，配一英寸高动态主摄",
+        "summary": "华为 Pura 80 系列手机 2025 年 6 月 11 日发布，Pro + 起售价 7999 元，支持天通卫星通信。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/459.htm"
-    },
-    {
-        "id": "news-009",
-        "category": "display",
-        "date": "2026-12-05",
-        "title": "米哈游推出《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机，688 元",
-        "summary": "米哈游新上架了一款《崩坏：星穹铁道》昔涟往昔的涟漪头戴式耳机礼盒，价格显示为 688 元，赠送仿珐琅金属徽章。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/455.htm"
-    },
-    {
-        "id": "news-010",
-        "category": "stock",
-        "date": "2026-12-05",
-        "title": "鸿海精密 11 月销售额达 1.26 万亿新台币创新高，同比增长 49%",
-        "summary": "鸿海精密今日发布公告，11 月营收 12,608 亿新台币（现汇率约合 2,550.6 亿元人民币），月减 3.40%，年增 49.33%，为历年同期最高。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/037/484.htm"
+        "link": "https://www.ithome.com/1/037/712.htm"
     }
 ]
 };
