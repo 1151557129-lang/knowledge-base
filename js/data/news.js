@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-09 13:11:15
+// 自动生成于 2026-12-10 15:40:15
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,83 +35,101 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-09",
-        "title": "Rogbid 推出 Model V 智能手表，搭载弹出式 500 万像素镜头",
-        "summary": "制造商 Rogbid 现已推出 Model V 智能手表。该产品采用联发科 MT 6769 芯片，配备 4GB 内存，可独立连接 4G 网络，起售价 159.99 美元（IT之家注：现汇率约合 1,070 元人民币）。",
+        "date": "2026-12-10",
+        "title": "小米 18 标准版手机首销当晚数据曝光，同比上代同期增长 100%",
+        "summary": "博主 @数码闲聊站 刚刚发文，曝光了小米 18 标准版手机今晚的首销数在今晚的小米 18 旗舰新品发布会上，小米 2026 年度收官之作 —— Xiaomi 18 标准版手机正式发布。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/469.htm"
+        "link": "https://www.ithome.com/1/040/180.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-12-09",
-        "title": "小米 REDMI 新机通过 3C 认证：支持 100W 快充",
-        "summary": "昨日有一款型号为 M016EB 的小米 5G 新机通过国家 3C 认证，目前三证齐全只待发布，预计有望在今年年底或 2027 年初发布。IT之家后续将保持关注。",
+        "date": "2026-12-10",
+        "title": "到手价 599 元：小米 Xiaomi 智能音箱 2 Pro 开售，全新球形外观、支持小米妙播 / 苹果隔空播放",
+        "summary": "小米 Xiaomi 智能音箱 2 Pro 今日开售，到手价 599 元。新品以“超级小爱灵活控家，精致好看家中百搭”为定位，在外观设计、声学架构、智能交互及全屋控制能力等方面实现全面升级。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/329.htm"
+        "link": "https://www.ithome.com/1/040/128.htm"
     },
     {
         "id": "news-003",
-        "category": "ai",
-        "date": "2026-12-09",
-        "title": "群联 11 月营收创同期新高，2027 年 AI 与服务器相关需求依旧强劲",
-        "summary": "群联近日公布 11 月合并营收 302.16 亿新台币（IT之家注：现汇率约合 61.07 亿元人民币），环比减少 4.17%，同比增长 330.32%，创同期新高。",
+        "category": "xiaomi",
+        "date": "2026-12-10",
+        "title": "小米推出 299 元米家智能电动窗帘伴侣（卷帘版）：IP44\t防水，4 个月超长续航",
+        "summary": "小米新上架了一款米家智能电动窗帘伴侣（卷帘版），首发价 299 元。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/507.htm"
+        "link": "https://www.ithome.com/1/040/125.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-09",
-        "title": "小鹏集团副总裁回应 BIS 新规影响：目前图灵芯片的生产与供应链一切正常",
-        "summary": "小鹏集团副总裁 @托马斯电火车 今日发文回应了 BIS 新规对于小鹏的影响：图灵 AI 芯片强大的端侧算力是 AI 大模型实现本地化部署，在复杂多变的物理世界场景中输出可靠决策的基石。",
+        "date": "2026-12-10",
+        "title": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起",
+        "summary": "谷歌与三星电子联合推出的智能眼镜于当地时间 12 月 10 日正式上市，首发市场包括美国和韩国。整机重约 41 克，不同款式的实际重量略有差异。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/502.htm"
+        "link": "https://www.ithome.com/1/040/182.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-12-09",
-        "title": "HWiNFO v8.61 新增英伟达 RTX 60 系列核心架构 Rubin 早期支持",
-        "summary": "Wccftech 今日发现，硬件监测软件 HWiNFO 最新发布的 v8.61 Build 6135 预览版更新内容涉及 NVIDIA Rubin 架构的早期支持。",
+        "date": "2026-12-10",
+        "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
+        "summary": "当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/497.htm"
+        "link": "https://www.ithome.com/1/040/150.htm"
     },
     {
         "id": "news-006",
-        "category": "display",
-        "date": "2026-12-09",
-        "title": "华擎幻影电竞显示器上新：34\" 1500R WQHD 200Hz 双模、27\" QHD 240Hz",
-        "summary": "华擎 (ASRock) 今日宣布推出三款幻影电竞 (Phantom Gaming) 系列显示器新品，分别为 PG34QSR、PG27QSH 与 PG27QSL。",
+        "category": "ai",
+        "date": "2026-12-10",
+        "title": "江波龙：已实现 30B-MoE 模型在智能手机上完整部署，PC 端 AI 模型规模提升 3.2 倍",
+        "summary": "江波龙今日发布投资者关系活动记录表，其中披露端侧 AI 存储方案的最新进展。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/505.htm"
+        "link": "https://www.ithome.com/1/040/145.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-09",
-        "title": "首款第三方品牌入耳式星闪耳机开售：漫步者 Lolli Spark 搭载海思谛听芯片、支持双模连接，379 元",
-        "summary": "漫步者官方今日宣布，首款第三方品牌入耳式星闪耳机 —— Lolli Spark 正式上市，搭载海思谛听芯片、支持星闪 / 蓝牙双模连接，售价 379 元。",
+        "date": "2026-12-10",
+        "title": "华为折叠屏 5G 手机海外回归：HUAWEI Pura X Max 全球版确认支持 5G 通信",
+        "summary": "华为今日在海外市场推出 Pura X Max 阔折叠手机的全球版。华为全球官网显示，这款手机预装 EMUI 16.0 系统，提供冰晶白、午夜黑、波尔多红等配色，处理器等信息配置暂未公布。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/487.htm"
+        "link": "https://www.ithome.com/1/040/184.htm"
     },
     {
         "id": "news-008",
         "category": "display",
-        "date": "2026-12-09",
-        "title": "联想拯救者预告 200W 多口屏显充电器：游戏本 / 平板 / 手机同充",
-        "summary": "联想拯救者今日发文预告了一款 200W 电竞多口电源适配器，命名为“LEGION 200W 超能矩阵”。这款充电器支持多种主流快充协议，可同时为游戏本、平板和手机补能，并配备屏显功能，可实时显示输出功率。",
+        "date": "2026-12-10",
+        "title": "6999 元：海信大白闺蜜机 X8 Pro Max 开启预售，32 英寸 4K 面板",
+        "summary": "海信大白闺蜜机 X8 Pro Max 现已开启预售，新品配备 32 英寸 4K 面板，支持移动 & 桌面两种使用模式，售价 6999 元。这款产品配备天鹅颈无界架构，支持前后 105 度俯仰调节、35cm 升降，屏幕支持快拆。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/412.htm"
+        "link": "https://www.ithome.com/1/040/176.htm"
     },
     {
         "id": "news-009",
-        "category": "stock",
-        "date": "2026-12-09",
-        "title": "王兴称美团 2027 年加大线下零售推进力度，消息称覆盖零食便利、生鲜超市、加盟酒店",
-        "summary": "2026 年三季度财报会上，美团创始人、CEO 王兴说，公司将在 2027 年加大线下零售的推进力度。王兴点名小象超市线下门店和社区超市快乐猴，称两者分别代表美团的品质零售和折扣零售。",
+        "category": "display",
+        "date": "2026-12-10",
+        "title": "华为发布 Pura X Max 阔折叠手机全球版，EMUI 16 系统",
+        "summary": "华为今日在海外市场推出 Pura X Max 全球版。该机已于今年 4 月在中国发布，搭载麒麟 9030 Pro 芯片。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/039/443.htm"
+        "link": "https://www.ithome.com/1/040/143.htm"
+    },
+    {
+        "id": "news-010",
+        "category": "stock",
+        "date": "2026-12-10",
+        "title": "玛莎拉蒂官宣重返 E 级车市场，全新 Levante SUV 计划 2028 年推出",
+        "summary": "玛莎拉蒂品牌今日发布为自身量身定制的全新增长战略规划，重返 E 级（中大型豪华车）细分市场是该规划的核心内容之一。玛莎拉蒂表示，该细分市场约占豪华汽车市场份额的 40%，是重要的利润来源，玛莎拉蒂在这一领域拥有深厚积淀。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/040/147.htm"
+    },
+    {
+        "id": "news-011",
+        "category": "stock",
+        "date": "2026-12-10",
+        "title": "百度上市以来首次现金分红：计划派发约 1.5 亿美元",
+        "summary": "百度集团今日在港交所发布公告称，公司董事会已批准宣派及派付首次现金股息，股息总额约为 1.5 亿美元（IT之家注：现汇率约合 10.03 亿元人民币）。百度表示，将根以期为股东提供定期回报。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/040/107.htm"
     }
 ]
 };
