@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-10 15:40:15
+// 自动生成于 2026-12-11 16:49:38
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,101 +35,74 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-10",
-        "title": "小米 18 标准版手机首销当晚数据曝光，同比上代同期增长 100%",
-        "summary": "博主 @数码闲聊站 刚刚发文，曝光了小米 18 标准版手机今晚的首销数在今晚的小米 18 旗舰新品发布会上，小米 2026 年度收官之作 —— Xiaomi 18 标准版手机正式发布。",
+        "date": "2026-12-11",
+        "title": "vivo 声明：S70 系列新品发布会采用定向邀约制，未开放任何售票渠道",
+        "summary": "vivo 今晚发布官方声明：vivo S70 系列新品发布会采用定向邀约制，未开放任何售票渠道，亦未授权任何第三方售卖入场资格。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/180.htm"
+        "link": "https://www.ithome.com/1/040/759.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-12-10",
-        "title": "到手价 599 元：小米 Xiaomi 智能音箱 2 Pro 开售，全新球形外观、支持小米妙播 / 苹果隔空播放",
-        "summary": "小米 Xiaomi 智能音箱 2 Pro 今日开售，到手价 599 元。新品以“超级小爱灵活控家，精致好看家中百搭”为定位，在外观设计、声学架构、智能交互及全屋控制能力等方面实现全面升级。",
+        "date": "2026-12-11",
+        "title": "iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩《王者荣耀》",
+        "summary": "近期 AI 逆向实现了很多有趣的项目，让不少设备有了新玩法。而其中最受大家关注的就包括让小米手机刷入苹果 iOS。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/128.htm"
+        "link": "https://www.ithome.com/1/040/756.htm"
     },
     {
         "id": "news-003",
-        "category": "xiaomi",
-        "date": "2026-12-10",
-        "title": "小米推出 299 元米家智能电动窗帘伴侣（卷帘版）：IP44\t防水，4 个月超长续航",
-        "summary": "小米新上架了一款米家智能电动窗帘伴侣（卷帘版），首发价 299 元。",
+        "category": "ai",
+        "date": "2026-12-11",
+        "title": "摩托罗拉首款带摄像头的耳夹式耳机曝光，让 AI 陪用户看世界",
+        "summary": "外媒 Android Headlines 今日曝光了摩托罗拉下一代耳夹式耳机，可以看到耳机上搭载了摄像头，报道称很可能是为联想 AI 助手 Qira 打造的。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/125.htm"
+        "link": "https://www.ithome.com/1/040/782.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-10",
-        "title": "谷歌、三星合作智能眼镜登陆美韩市场：支持 Gemini，售 395 美元起",
-        "summary": "谷歌与三星电子联合推出的智能眼镜于当地时间 12 月 10 日正式上市，首发市场包括美国和韩国。整机重约 41 克，不同款式的实际重量略有差异。",
+        "date": "2026-12-11",
+        "title": "腾讯云通报 HashiCorp 安全事件：Terraform Provider不受影响，但客户需立即轮换HCP Terraform凭据",
+        "summary": "腾讯云今日发布安全通告，就 HashiCorp 安全事件（HCSEC-2026-64）的影响作出说明。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/182.htm"
+        "link": "https://www.ithome.com/1/040/766.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-12-10",
-        "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
-        "summary": "当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。",
+        "date": "2026-12-11",
+        "title": "闲鱼社区规范 AI 商品及服务：禁止境外大模型账号、Token 与 API 中转交易",
+        "summary": "闲鱼官方今日发布关于规范 AI 相关商品及服务的治理公告，明确了重点治理范围、发布与交易要求及处理方式。公告依旨在维护平台交易秩序。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/150.htm"
+        "link": "https://www.ithome.com/1/040/761.htm"
     },
     {
         "id": "news-006",
-        "category": "ai",
-        "date": "2026-12-10",
-        "title": "江波龙：已实现 30B-MoE 模型在智能手机上完整部署，PC 端 AI 模型规模提升 3.2 倍",
-        "summary": "江波龙今日发布投资者关系活动记录表，其中披露端侧 AI 存储方案的最新进展。",
+        "category": "display",
+        "date": "2026-12-11",
+        "title": "高途教育：部分业务系统数据遭未授权获取，可能包括用户手机号等",
+        "summary": "中国在线教育公司高途今日发布网络安全事件声明，公司部分业务系统发生网络安全事件。初步调查显示，未经授权的第三方获取了大量数据，可能包括用户手机号、自选昵称、课程及订单信息。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/145.htm"
+        "link": "https://www.ithome.com/1/040/767.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-10",
-        "title": "华为折叠屏 5G 手机海外回归：HUAWEI Pura X Max 全球版确认支持 5G 通信",
-        "summary": "华为今日在海外市场推出 Pura X Max 阔折叠手机的全球版。华为全球官网显示，这款手机预装 EMUI 16.0 系统，提供冰晶白、午夜黑、波尔多红等配色，处理器等信息配置暂未公布。",
+        "date": "2026-12-11",
+        "title": "大众官宣与合作伙伴联合开发下一代汽车定制芯片，命名 Lambda 51°",
+        "summary": "大众汽车集团今日发布公告，计划与技术合作伙伴共同开发面向下一代汽车的定制化芯片。该芯片系列命名为 Lambda 51°，将经过设计以满足集团的特定车辆需求。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/184.htm"
+        "link": "https://www.ithome.com/1/040/689.htm"
     },
     {
         "id": "news-008",
-        "category": "display",
-        "date": "2026-12-10",
-        "title": "6999 元：海信大白闺蜜机 X8 Pro Max 开启预售，32 英寸 4K 面板",
-        "summary": "海信大白闺蜜机 X8 Pro Max 现已开启预售，新品配备 32 英寸 4K 面板，支持移动 & 桌面两种使用模式，售价 6999 元。这款产品配备天鹅颈无界架构，支持前后 105 度俯仰调节、35cm 升降，屏幕支持快拆。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/176.htm"
-    },
-    {
-        "id": "news-009",
-        "category": "display",
-        "date": "2026-12-10",
-        "title": "华为发布 Pura X Max 阔折叠手机全球版，EMUI 16 系统",
-        "summary": "华为今日在海外市场推出 Pura X Max 全球版。该机已于今年 4 月在中国发布，搭载麒麟 9030 Pro 芯片。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/143.htm"
-    },
-    {
-        "id": "news-010",
         "category": "stock",
-        "date": "2026-12-10",
-        "title": "玛莎拉蒂官宣重返 E 级车市场，全新 Levante SUV 计划 2028 年推出",
-        "summary": "玛莎拉蒂品牌今日发布为自身量身定制的全新增长战略规划，重返 E 级（中大型豪华车）细分市场是该规划的核心内容之一。玛莎拉蒂表示，该细分市场约占豪华汽车市场份额的 40%，是重要的利润来源，玛莎拉蒂在这一领域拥有深厚积淀。",
+        "date": "2026-12-11",
+        "title": "市值约 3.1 亿元，宁德时代控股股东拟向上海交大“曾毓群教育基金”捐赠 150 万股 A 股",
+        "summary": "宁德时代今日晚间发布公告，公司控股股东厦门瑞庭投资有限公司拟向上海交通大学教育发展基金会无偿捐赠其持有的公司 150 万股 A 股无限售流通股，占公司总股本的 0.0324%。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/147.htm"
-    },
-    {
-        "id": "news-011",
-        "category": "stock",
-        "date": "2026-12-10",
-        "title": "百度上市以来首次现金分红：计划派发约 1.5 亿美元",
-        "summary": "百度集团今日在港交所发布公告称，公司董事会已批准宣派及派付首次现金股息，股息总额约为 1.5 亿美元（IT之家注：现汇率约合 10.03 亿元人民币）。百度表示，将根以期为股东提供定期回报。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/040/107.htm"
+        "link": "https://www.ithome.com/1/040/751.htm"
     }
 ]
 };
