@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-15 20:39:00
+// 自动生成于 2026-12-16 12:41:55
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,92 +35,83 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-15",
-        "title": "消息称小米 SU7 加长版（SU9）现身北京市通州区，支持后轮转向",
-        "summary": "博主 @尊川川 昨日发文透露，小米 SU7 加长版（也就是俗称 SU9）现身北京市通州区。博主还在评论区透露，该车支持后轮转向。",
+        "date": "2026-12-16",
+        "title": "一加公布全新充电器“小魔盒”：多口设计，12 月 17 日见",
+        "summary": "一加今日公布了一款全新充电器“小魔盒”，该产品将在 12 月 17 日发布，预计将与一加 Turbo7 系列手机同台登场。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/488.htm"
+        "link": "https://www.ithome.com/1/043/082.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-12-15",
-        "title": "Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等",
-        "summary": "在 10 月随 HomeView 发布之后，Apple Home Collection 智能家居配件直到今天才开始在苹果官网及线下零售店销售。",
+        "date": "2026-12-16",
+        "title": "荣耀 Power3 手机高清外观图曝光：有望搭载 14000mAh 电池，1 月 14 日开启预约",
+        "summary": "在今日的 2026 荣耀全球创作者盛典暨腰果派对上，荣耀 Power3 手机官宣将于 2027 年 1 月 14 日开启预约。新机宣传语为“最强户外轻旗舰”，是 Power 系列的最新一代。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/482.htm"
+        "link": "https://www.ithome.com/1/043/081.htm"
     },
     {
         "id": "news-003",
         "category": "xiaomi",
-        "date": "2026-12-15",
-        "title": "用户催更澎湃 OS 系统信号堆叠功能，小米王乐回应称“预备备了”",
-        "summary": "信号堆叠设计近期成为用户关注的系统优化方向之一。网友昨日在微博向小米公司应用软件部总监王乐催更澎湃 OS 系统的信号堆叠功能。",
+        "date": "2026-12-16",
+        "title": "小米汽车、特来电合作充电站落地京沪：支持最高 480kW/720kW 功率",
+        "summary": "今日有用户发现，小米汽车与特来电的合作充电站已经在小米汽车 App 充电地图中上线，目前仅在北京和上海两地开通 7 个站点，其名称均带有“小米合作充电站（邀请体验）”字样。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/477.htm"
+        "link": "https://www.ithome.com/1/043/077.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-15",
-        "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
-        "summary": "谷歌官方今日发布《AI 与经济图谱 2.0》研究报告，分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据，数规模达 1.0 版本的 4 倍。",
+        "date": "2026-12-16",
+        "title": "美国四州联合起诉 OpenAI、Anthropic、谷歌等公司，要求暂缓新模型开发",
+        "summary": "美国四名州检察长联合提起联邦诉讼，指控多家 AI 企业明知其正在开发的产品存在安全隐患，仍持续推进相关技术研发，并要求法院暂时叫停新一代 AI 模型的训练和开发工作。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/513.htm"
+        "link": "https://www.ithome.com/1/043/119.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-12-15",
-        "title": "OpenAI：2027 年将成为智能体企业元年",
-        "summary": "OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。",
+        "date": "2026-12-16",
+        "title": "英特尔酷睿 Ultra 9 4970K BFC 搭载 Xe3 核显，频率相比 Arrow Lake 提升 55%",
+        "summary": "英特尔下一代桌面处理器 Nova Lake-S 的集成显卡性能首次出现在 Geekbench 6 的 AI 基准测试数最新曝光的跑分结果显示，旗舰型号酷睿 Ultra 9 4970K BFC 拥有 16 个计算单元，最高频率达 3100 ...。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/501.htm"
+        "link": "https://www.ithome.com/1/043/086.htm"
     },
     {
         "id": "news-006",
         "category": "ai",
-        "date": "2026-12-15",
-        "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
-        "summary": "国内经典情景喜剧《我爱我家》最近迎来 AI 二创，网友用 AI 给这一剧集制作了续集内容。《我爱我家》著作权方发布了版权维权声明，要求停止侵权并即刻下架涉案视频。",
+        "date": "2026-12-16",
+        "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
+        "summary": "迷你主机制造商 GEEKOM（积核）预览了首款已知的搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/494.htm"
+        "link": "https://www.ithome.com/1/043/079.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-15",
-        "title": "LG Innotek 宣布向半导体基板领域投资 3 万亿韩元，提升 FC-BGA 基板产能",
-        "summary": "LG Innotek 当地时间今日宣布将向半导体基板领域进行总计 3 万亿韩元（IT之家注：现汇率约合 151.59 亿元人民币）的大规模投资，重心放在提升 FC-BGA 基板产能。",
+        "date": "2026-12-16",
+        "title": "惠科 30 亿元氧化物显示技术研发及产业化项目由长沙迁至绵阳",
+        "summary": "惠科股份今日发布公告，宣布其计划投资约 30 亿元人民币的氧化物 (Oxide) 显示技术研发及产业化项目由原定的长沙迁至绵阳，该项目内部投资结构也进行了调整。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/487.htm"
+        "link": "https://www.ithome.com/1/043/128.htm"
     },
     {
         "id": "news-008",
         "category": "display",
-        "date": "2026-12-15",
-        "title": "绘王推出 Kamvas 12 (Gen3) 数位屏，选用 12.2\" WUGXA 60Hz 面板",
-        "summary": "绘王 (HUION) 近日推出了数位屏新品 Kamvas 12 (Gen3)。其选用 12.2\" WUGXA (1920×1080) 60Hz IPS LCD 显示面板，支持 16,348 级压力感应。",
+        "date": "2026-12-16",
+        "title": "消息称 SK 海力士加入 12 英寸光罩 / 掩膜联盟，改善 High NA EUV 生产效率",
+        "summary": "韩媒 THE ELEC 当地时间今日报道称，SK 海力士已正式加入 ASML 等企业共同牵头成立的 12 英寸（IT之家注：准确说是 12\" × 6\"）光罩 / 掩膜联盟，共同推进 High NA EUV 光刻系统生产效率的改进。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/479.htm"
+        "link": "https://www.ithome.com/1/043/087.htm"
     },
     {
         "id": "news-009",
         "category": "display",
-        "date": "2026-12-15",
-        "title": "850 亿日元成交：瑞萨官宣收购夏普三重龟山二厂，将改建为半导体工厂",
-        "summary": "Renesas（瑞萨）当地时间今日正式宣布将收购 SHARP（夏普）位于日本三重县龟山市的第二工厂。",
+        "date": "2026-12-16",
+        "title": "特斯拉确认：佛州 Model Y 致命车祸前 30 秒曾启用辅助驾驶功能",
+        "summary": "特斯拉向美国国家公路交通安全管理局（NHTSA）提交的事故报告显示，在今年 10 月发生在美国佛罗里达州的一起致命事故中，涉事车辆的驾驶辅助系统在事故发生前 30 秒内处于启用状态。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/470.htm"
-    },
-    {
-        "id": "news-010",
-        "category": "stock",
-        "date": "2026-12-15",
-        "title": "大规模资料外泄事件频发，香港证监会提醒持牌机构加强管控措施",
-        "summary": "香港证券及期货事务监察委员会今日发布通函，鉴于香港近期资料外泄事件急剧上升，提醒持牌法团、获证监会发牌的虚拟资产服务提供者及有联系实体（统称“持牌机构”）检视及加强其系统及管控措施，以保护客户资料。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/042/462.htm"
+        "link": "https://www.ithome.com/1/043/083.htm"
     }
 ]
 };
