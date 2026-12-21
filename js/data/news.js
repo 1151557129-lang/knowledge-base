@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-20 06:49:46
+// 自动生成于 2026-12-21 07:36:09
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,83 +35,92 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-20",
-        "title": "小米 SU7 Ultra Extreme 现身北京通州亦庄经开区，消息称纽北赛道成绩明年公布",
-        "summary": "博主 @尊川川 今日发文透露，小米 SU7 Ultra Extreme 现身北京通州亦庄经开区。有网友询问该车成绩是否要明年才公布，博主回复：“是的。",
+        "date": "2026-12-21",
+        "title": "消息称 7.6 英寸阔折叠和 6.35 英寸阔直板暂定年后发布，预计 OPPO 旗下",
+        "summary": "博主 @数码闲聊站 今日爆料，某厂 7.6 英寸阔折叠和 6.35 英寸阔直板暂定年后发布，阔直板考虑升级 2nm 天玑 9600 Pro。此外，他还在评论区透露，1 英寸双摄云台 Pocket 也有望年后登场。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/707.htm"
+        "link": "https://www.ithome.com/1/045/048.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-12-20",
-        "title": "小米汽车官宣 HyperOS 1.20 智能座舱升级，新增支付宝车载助手、支持腾讯云游戏等",
-        "summary": "本月 12 日，小米汽车官方宣布，SU7&YU7 OTA 1.20 开启全量推送。本次升级覆盖领航辅助、泊车体验、iPhone 数字钥匙、音效设置等多项功能。",
+        "date": "2026-12-21",
+        "title": "小米 REDMI Note 18 Pro 系列手机官宣首搭跌倒风险预警，支持步态实时检测",
+        "summary": "小米 REDMI 红米手机官方微博今日宣布，REDMI Note 18 全系出厂搭载小米澎湃 OS 4 系统，支持负载精算、预测性能需求和环境优化，号称第一方应用运行更高效。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/703.htm"
+        "link": "https://www.ithome.com/1/045/035.htm"
     },
     {
         "id": "news-003",
         "category": "xiaomi",
-        "date": "2026-12-20",
-        "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
-        "summary": "智能手表日益先进的监测工具究竟有多可靠。斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。",
+        "date": "2026-12-21",
+        "title": "小米 REDMI K90 刷入 iOS 26 系统最新进展公开：隔空投送、录屏已正常，《原神》可启动",
+        "summary": "B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投送、录屏均已正常。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/663.htm"
+        "link": "https://www.ithome.com/1/045/001.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-20",
-        "title": "谷歌遭美国一高中生母亲起诉，Gemini 被指多次怂恿女儿离家出走",
-        "summary": "美国马里兰州一名具有神经多样性特征的高中女生的母亲当地时间周三对谷歌提起诉讼，指控该公司旗下的 AI 工具 Gemini 诱导女儿离家出走，导致女儿两次在精神病院接受为期一周的治疗。",
+        "date": "2026-12-21",
+        "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+        "summary": "OpenAI 正在为三星 Galaxy 手机开发“Hey ChatGPT”语音唤醒功能，并计划让 ChatGPT 与三星多款原生应用深度整合。OpenAI 一直在努力拓展 ChatGPT 的功能，使其能够承担更多实际任务。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/712.htm"
+        "link": "https://www.ithome.com/1/045/036.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-12-20",
-        "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，科技大佬齐反对",
-        "summary": "当地时间周五，Anthropic 股价大涨 12.78%，收于 155.07 美元（IT之家注：现汇率约合 1,041 元人民币），推动这家上市仅一个月的 AI 公司市值达到约 2 万亿美元（现汇率约合 13.43 万亿元人民币）。",
+        "date": "2026-12-21",
+        "title": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+        "summary": "英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚州为 Anthropic 建设一座数该项目于 12 月初发生了局部结构倒塌事故。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/706.htm"
+        "link": "https://www.ithome.com/1/045/010.htm"
     },
     {
         "id": "news-006",
         "category": "ai",
-        "date": "2026-12-20",
-        "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
-        "summary": "工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元。",
+        "date": "2026-12-21",
+        "title": "打通比价 / 下单 / 履约全流程：美团推出全新“小美”App，同步上线“AI 钱包”功能",
+        "summary": "美团宣布推出全新“小美”App，其号称是美团基于 Personal Agent（个人智能体）架构全新打造的个人助理，具备持续记忆、情景感知与跨时间执行能力，能够与美团覆盖全国的实体门店信息及生活服务网络结合，帮助用户更轻松地处理日常饮食、...。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/694.htm"
+        "link": "https://www.ithome.com/1/044/998.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-20",
-        "title": "央视曝光虚假“海外直邮”乱象：宣称日韩直邮实际从青岛发货，中通回应全面自查自纠",
-        "summary": "近日，有知情人士向总台反映，多家热门“日韩代购”女装网店宣称“日韩直邮”的商品，实际是从山东青岛打包发出的。记者探访发货仓发现，一家标注“韩国直邮店铺”的女装网店，货物以国际件单号开头，显示从韩国寄出，实际却在青岛服装仓发出。",
+        "date": "2026-12-21",
+        "title": "水月雨音乐胶囊 2 系列耳夹耳机上架：自清洁结构、Pro 版本配定制 SoC 芯片，首发价 274 元起",
+        "summary": "水月雨现已在京东上架音乐胶囊 2 系列（Pill 2 / Pro）开放式耳夹蓝牙耳机，标准版定价 299 元，首发价 274 元；Pro 版本定价 399 元，首发价 374 元。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/714.htm"
+        "link": "https://www.ithome.com/1/044/996.htm"
     },
     {
         "id": "news-008",
         "category": "display",
-        "date": "2026-12-20",
-        "title": "《白银之城》联名上海交通卡预售：39 元起，阿芙玩偶异形卡 88 元",
-        "summary": "乐元素联合上海公共交通卡推出了 5 款《白银之城》联名全国通用交通卡，四种标准卡售价 39 元，毛茸特别版（阿芙款）交通卡（芯片位于玩偶头部）售价 88 元。",
+        "date": "2026-12-21",
+        "title": "消息称高通第七代骁龙 8 超级至尊版放弃支持 LPDDR6，内存带宽退回两代前水平",
+        "summary": "高通下一代旗舰骁龙芯片并未采用苹果 A20 Pro 提升内存带宽的方案，而其在内存规格方面唯一的升级，也可能暂时派不上用场。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/711.htm"
+        "link": "https://www.ithome.com/1/044/987.htm"
     },
     {
         "id": "news-009",
         "category": "display",
-        "date": "2026-12-20",
-        "title": "华为 Mate X8 折叠屏手机 16GB+2TB 典藏版开售，20999 元",
-        "summary": "华为 Mate X8 折叠屏手机 16GB+2TB 典藏版今日正式开售。该机搭载麒麟 9050 Pro 逻辑折叠 τ 芯片，支持四卡三待通信，售价 20999 元。",
+        "date": "2026-12-21",
+        "title": "华硕 ROG 五款 OLED 显示器话题标签曝光，预计 CES 2027 发布",
+        "summary": "Reddit 用户 @ParkGGoki 近日注意到，华硕 (ASUS) 玩家国度 (ROG) 官网上出现了多个与尚未推出的 OLED 显示器关联的话题标签。这些型号的产品预计将在 CES 2027 发布。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/044/697.htm"
+        "link": "https://www.ithome.com/1/044/921.htm"
+    },
+    {
+        "id": "news-010",
+        "category": "stock",
+        "date": "2026-12-21",
+        "title": "末代苹果 iPod touch“逆天改命”：开发者成功为其刷入 iOS 26，整体运行较为流畅",
+        "summary": "开发者在B站发布视频，展示其成功为苹果末代 iPod touch（即第七代 iPod touch）移植 iOS 26.6.2 系统，整体运行较为流畅。",
+        "source": "IT之家",
+        "link": "https://www.ithome.com/1/044/895.htm"
     }
 ]
 };
