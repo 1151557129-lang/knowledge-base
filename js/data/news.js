@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-22 07:44:30
+// 自动生成于 2026-12-23 07:35:06
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,92 +35,74 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-22",
-        "title": "79 元七彩虹推出 iGame 灵印 S101 单 USB-C 100W 充电头：支持小米百瓦 MiPPS / PD 3.2 AVS 协议",
-        "summary": "七彩虹现已在京东上架 COLORFUL iGame 灵印 S101 氮化镓充电头，该产品主打轻量化，支持小米 MiPPS 和 PD AVS 充电协议，定价为 79 元，将于 1 月 8 日发售，定价为 79 元。",
+        "date": "2026-12-23",
+        "title": "华为 nova 17 系列手机处理器信息曝光，View 阔直板有望首发麒麟 9015S 芯片",
+        "summary": "本月早些时候，博主 @数码闲聊站 刚刚曝光了各品牌预计会在春节前登场的新机，包括小米（含 REDMI）、vivo（含 iQOO）、OPPO（含一加）、荣耀和华为（含星芒）。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/684.htm"
+        "link": "https://www.ithome.com/1/046/216.htm"
     },
     {
         "id": "news-002",
-        "category": "xiaomi",
-        "date": "2026-12-22",
-        "title": "小米米家吸顶灯 Pro 几何光系列开启预约：提供卧室 / 客厅版本，823-1646 元",
-        "summary": "小米旗下米家吸顶灯 Pro 几何光系列现已在有品开启预约（点此访问），包含 D60 和 L100 两款型号，分别面向卧室和客厅等不同面积的居家照明空间，其中前者首发价 823 元，后者首发价 1646 元。",
+        "category": "ai",
+        "date": "2026-12-23",
+        "title": "韩国多家出版社收到疑似用于 AI 训练的图书采购订单，有合同甚至禁止打听买家身份",
+        "summary": "韩国一家出版社收到了一笔不同寻常的订单：一家大型图书经销商要求批量采购一批平时少有人问津的图书，随后另外三家大型竞争对手也纷纷下单。这家出版社怀疑，部分图书可能会被用于训练人工智能，但由于无从证实，最终还是照常发货。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/675.htm"
+        "link": "https://www.ithome.com/1/046/258.htm"
     },
     {
         "id": "news-003",
-        "category": "xiaomi",
-        "date": "2026-12-22",
-        "title": "小米 18T 标准版手机入网，有望首发联发科天玑 8600 芯片",
-        "summary": "数码博主 @数码闲聊站 今天（12 月 22 日）发布微博，称小米 18T 标准版（型号 M299EA）手机入网，并表示海外备案新增了小米 18T Pro Max 手机。",
+        "category": "ai",
+        "date": "2026-12-23",
+        "title": "15 岁阳光男孩因 AI 轻生，父亲怒告 OpenAI 和奥尔特曼",
+        "summary": "英国卫报昨日（12 月 22 日）发布博文，报道称 15 岁黎巴嫩少年自杀，家属已起诉 OpenAI 及其 CEO 萨姆 · 奥尔特曼（Sam Altman）。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/565.htm"
+        "link": "https://www.ithome.com/1/046/243.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-22",
-        "title": "韩国大幅上调 2027 年经济增长预期至 3.9%，AI 芯片出口成重要驱动力",
-        "summary": "受全球 AI 芯片需求激增推动，韩国财政经济部当地时间 12 月 22 日大幅上调经济增长预期，同时宣布明年将把缩小贫富差距作为经济政策的重点。",
+        "date": "2026-12-23",
+        "title": "截至 2026 年 9 月，我国生成式 AI 用户规模达 7.11 亿人、普及率 50.6%",
+        "summary": "中国互联网络信息中心（CNNIC）今天（23 日）发布第 58 次《中国互联网络发展状况统计报告》。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/688.htm"
+        "link": "https://www.ithome.com/1/046/234.htm"
     },
     {
         "id": "news-005",
-        "category": "ai",
-        "date": "2026-12-22",
-        "title": "欧洲央行：AI 让网络攻击翻倍，建议民众在家备好应急现金",
-        "summary": "欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具使黑客能发动数量更高、速度更快的网络攻击。",
+        "category": "display",
+        "date": "2026-12-23",
+        "title": "AOC 推出 AG257QS6 显示器：24.5\" QHD 360Hz HDR400，到手价 2049 元",
+        "summary": "AOC 近日在电商平台上架了 AG257QS6 显示器。这一型号基于 24.5\" 小尺寸 Fast IPS 面板，支持 QHD 360Hz，获得 VESA DisplayHDR 400 认证，到手价 2,049 元。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/679.htm"
+        "link": "https://www.ithome.com/1/046/223.htm"
     },
     {
         "id": "news-006",
-        "category": "ai",
-        "date": "2026-12-22",
-        "title": "阿里云：后量子密码是未来数年最重要的安全工程之一，迁移工作正在推进",
-        "summary": "今天（22 日）下午，阿里云通过公众号公布了后量子密码迁移规划。根阿里云正在推进后量子密码（Post-Quantum Cryptography，PQC）迁移，这是阿里云未来数年最重要的安全工程之一。",
+        "category": "display",
+        "date": "2026-12-23",
+        "title": "4.77GB 对 0.51GB：微软 Edge 在 Win11 磁盘占用为何约为谷歌 Chrome 浏览器的 9 倍",
+        "summary": "科技媒体 Windows Latest 今天（12 月 23 日）发布博文，指出在 Windows 11 系统“已安装的应用”中，微软 Copilot 显示占用接近 5GB 存储空间，并不代表该应用真实占用了这么多空间。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/678.htm"
+        "link": "https://www.ithome.com/1/046/205.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-22",
-        "title": "飞利浦推出“27M4N5500VT”27 英寸显示器：2K 360Hz / FHD 480Hz / HD 710Hz 三模，1599 元",
-        "summary": "飞利浦现已在京东上架“27M4N5500VT”27 英寸显示器，该机采用 2K 360Hz / FHD 480Hz / HD 710Hz 三模设计，定价为 1599 元。",
+        "date": "2026-12-23",
+        "title": "消息称三星电子、博通携手开发大芯片面板级封装，已有技术验证线运行",
+        "summary": "三星电子、博通两家企业正在面板级封装 (PLP) 上展开技术合作，希望通过以方代圆提升 AI XPU 的先进封装效率。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/687.htm"
+        "link": "https://www.ithome.com/1/046/199.htm"
     },
     {
         "id": "news-008",
-        "category": "display",
-        "date": "2026-12-22",
-        "title": "曝台积电探索“存储代工”新模式，把内存直接叠在 AI 芯片上",
-        "summary": "工商时报昨日（12 月 21 日）发布博文，报道称台积电正探索开创“存储代工”新模式，利用 SoIC 3D 堆叠技术，把定制的 DRAM 和 SRAM 直接制造并集成到 AI 逻辑芯片上。",
+        "category": "ai",
+        "date": "2026-12-23",
+        "title": "绘王 Kamvas 12 (Gen3) 入门数位屏国行上市：附 16K 数字笔，1032 元",
+        "summary": "绘王 (HUION) 今日正式通过国行渠道发售了 Kamvas 12 (Gen3) 数位屏。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/681.htm"
-    },
-    {
-        "id": "news-009",
-        "category": "display",
-        "date": "2026-12-22",
-        "title": "MiniMax 与四家国产 EDA 龙头企业达成战略合作：含华大九天、概伦电子、鸿芯微纳、芯和半导体",
-        "summary": "MiniMax 今天宣布与四家国产 EDA 龙头企业达成战略合作：与华大九天共同研发芯片设计智能体，与概伦电子合作开展模拟芯片设计，与鸿芯微纳推进数字芯片设计，以及与芯和半导体探索芯片封装方案，推动大模型与工业软件的双向协同迭代。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/673.htm"
-    },
-    {
-        "id": "news-010",
-        "category": "stock",
-        "date": "2026-12-22",
-        "title": "Slate：苹果 Apple Store 怎么了？“美国最佳购物体验”已变味",
-        "summary": "科技媒体 Slate 昨日（12 月 21 日）发布博文，指出曾被视为“美国最佳购物体验”的 Apple Store 线下门店已变味，已从“用户体验至上”转向“业绩优先”，其店员的推销指标越来越重。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/045/543.htm"
+        "link": "https://www.ithome.com/1/046/261.htm"
     }
 ]
 };
