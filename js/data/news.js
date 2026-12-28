@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-27 07:32:46
+// 自动生成于 2026-12-28 08:32:23
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,83 +35,83 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-27",
-        "title": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布",
-        "summary": "荣耀手机官方今日宣布，荣耀 X90 Pro Max 手机将于 1 月 4 日 14:30 发布。根荣耀 X90 Pro Max 手机拥有全新配色，包括年年有鱼、月影白和幻夜黑。",
+        "date": "2026-12-28",
+        "title": "荣耀 HONOR Life FlyClip 3 耳夹耳机开售：单只轻至 5.3g、Hi-Res 金标认证，349 元",
+        "summary": "荣耀智慧生活今日宣布，全新 HONOR Life FlyClip 3 耳夹耳机正式开售，首销 349 元。该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/104.htm"
+        "link": "https://www.ithome.com/1/048/484.htm"
     },
     {
         "id": "news-002",
-        "category": "ai",
-        "date": "2026-12-27",
-        "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
-        "summary": "埃隆 · 马斯克（Elon Musk）于当地时间 12 月 26 日晚（北京时间 12 月 27 日）在 X 平台连续回复互动时，进一步披露了下一代 AI 模型 Grok 4.8 的最新基准对比与研发进展。",
+        "category": "xiaomi",
+        "date": "2026-12-28",
+        "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
+        "summary": "今日，@小米对讲机 发布新品预热海报，宣布一款手机专属设备将于 12 月 30 日上午 10 点开启众筹预约。从官方公布的产品外观及功能来看，新品或为无线领夹麦克风类产品。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/139.htm"
+        "link": "https://www.ithome.com/1/048/454.htm"
     },
     {
         "id": "news-003",
-        "category": "ai",
-        "date": "2026-12-27",
-        "title": "Omdia：2027 年 HBM 供应价格预计将比今年高出 50% 至 90%，英伟达市场份额预计降至 43%",
-        "summary": "市场研究机构 Omdia 近日发布报告称，英伟达在全球 HBM 总需求的占比将从去年的 71% 降至今年的 57%，明年进一步降至 43%，两年间占比下降 28 个百分点。",
+        "category": "xiaomi",
+        "date": "2026-12-28",
+        "title": "OPPO 钱包优行卡 · 北京互通卡上线：畅行全国公交地铁，免开卡费、无需充值",
+        "summary": "OPPO 钱包优行卡 · 北京互通卡现已正式上线，免开卡费、无需充值，用户使用支付宝签约开通后，即可使用一张卡畅行全国公交地铁，并领取蚂蚁森林能量。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/124.htm"
+        "link": "https://www.ithome.com/1/048/449.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-27",
-        "title": "今年前 10 个月全国上线微短剧近 55 万部：是去年全年近 17 倍，AI 剧超 94%",
-        "summary": "国家广播电视总局数今年前 10 个月，全国上线微短剧近 55 万部，是去年全年的近 17 倍（同比增幅约 1600%），其中 AI 剧超过 94%。",
+        "date": "2026-12-28",
+        "title": "AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2",
+        "summary": "Arena（arena.ai）平台第 52 周（2026 年 12 月 21 日 ~12 月 27 日）大模型榜单已更新。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/119.htm"
+        "link": "https://www.ithome.com/1/048/501.htm"
     },
     {
         "id": "news-005",
-        "category": "display",
-        "date": "2026-12-27",
-        "title": "AOC 推出“Q27G41HE”27 英寸显示器：2K 210Hz 超频，841 元（国补后 799 元）",
-        "summary": "AOC 现已在京东上架型号为“Q27G41HE”的 27 英寸显示器，该机主打 2K 210Hz 超频，定价为 841 元，部分地区国补后低至 799 元。",
+        "category": "ai",
+        "date": "2026-12-28",
+        "title": "机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU",
+        "summary": "继此前展示的集成尾灯的游戏本后，机械革命 (Mechrevo) 近日接连对即将在 CES 2027 上公布的 PC 新品进行预热。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/106.htm"
+        "link": "https://www.ithome.com/1/048/509.htm"
     },
     {
         "id": "news-006",
-        "category": "display",
-        "date": "2026-12-27",
-        "title": "消息称苹果 iPhone Air 2 手机 OLED 面板由三星、LG 共同供应",
-        "summary": "分析机构 UBI Research 近日发文称，乐金显示（LG Display）将于 2027 年 1 月起为苹果 iPhone Air 2 手机生产 OLED 面板，年供应规模约为 300 万块。",
+        "category": "ai",
+        "date": "2026-12-28",
+        "title": "魅族 AI 小方块官宣搭载 Flyme AIOS：支持全新 AI 交互体验，定档 1 月 6 日发布",
+        "summary": "魅族科技官方刚刚最新宣布，魅族 AI 小方块将搭载 Flyme AIOS 系统，支持全新的 AI 交互体验。根魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/100.htm"
+        "link": "https://www.ithome.com/1/048/499.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-27",
-        "title": "盛色推出“S63Q”23.8 英寸显示器：2K 260Hz 超频 + 圆偏光技术，1101 元（国补后 919 元）",
-        "summary": "盛色现已在京东上架型号为“S63Q”的 23.8 英寸显示器，该机为 2K 260Hz 规格，定价为 1101 元，部分地区国补后低至 919 元。",
+        "date": "2026-12-28",
+        "title": "酷派阔直板手机第二代将至：尺寸增大至 7.X 英寸，依旧采用 LCD 屏",
+        "summary": "酷派阔直板手机第二代将至。这一代的阔直板手机屏幕由前代的 6.38 英寸扩大至了 7.X 英寸。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/033.htm"
+        "link": "https://www.ithome.com/1/048/506.htm"
     },
     {
         "id": "news-008",
-        "category": "stock",
-        "date": "2026-12-27",
-        "title": "国家统计局：1-11 月份电子行业利润同比增长 1.0 倍",
-        "summary": "国家统计局工业司首席统计师于卫宁今日解读 2026 年 1 至 11 月份工业企业利润数据。该区间内电子行业利润同比增长 1.0 倍。",
+        "category": "display",
+        "date": "2026-12-28",
+        "title": "1/1.1 英寸，三星发布 ISOCELL HPU 2 亿像素 CMOS",
+        "summary": "三星半导体在其官网上线了全新 2 亿像素旗舰移动图像传感器 ISOCELL HPU，目前该产品已处于量产状态。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/113.htm"
+        "link": "https://www.ithome.com/1/048/504.htm"
     },
     {
         "id": "news-009",
-        "category": "stock",
-        "date": "2026-12-27",
-        "title": "国家统计局：2026 年 1—11 月份汽车制造业利润总额 3142.1 亿元，同比下降 28.5%",
-        "summary": "国家统计局发布数2026 年 1—11 月份，全国规模以上工业企业实现利润总额 74548.5 亿元，同比增长 14.8%。",
+        "category": "display",
+        "date": "2026-12-28",
+        "title": "华硕 ROG 降临 TWS II OLED 游戏耳机曝光，充电盒集成屏幕",
+        "summary": "X 平台人士 Evan Blass (@_evanblass_) 北京时间今日下午曝光了华硕 ROG 降临 TWS II OLED 真无线游戏耳机 (ROG Cetra True Wireless II OLED) 的外观设计。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/107.htm"
+        "link": "https://www.ithome.com/1/048/489.htm"
     }
 ]
 };
