@@ -1,6 +1,6 @@
 // ============================================
 // 资讯新闻 - 四板块数据
-// 自动生成于 2026-12-28 08:32:23
+// 自动生成于 2026-12-29 08:38:40
 // 运行 python3 scripts/fetch_news.py 更新
 // ============================================
 
@@ -35,83 +35,74 @@ const NEWS_DATA = {
     {
         "id": "news-001",
         "category": "xiaomi",
-        "date": "2026-12-28",
-        "title": "荣耀 HONOR Life FlyClip 3 耳夹耳机开售：单只轻至 5.3g、Hi-Res 金标认证，349 元",
-        "summary": "荣耀智慧生活今日宣布，全新 HONOR Life FlyClip 3 耳夹耳机正式开售，首销 349 元。该耳机提供香槟金与曜石黑两种配色选择，单只耳机重量约为 5.3g，搭配高回弹连接桥以平衡夹持力度。",
+        "date": "2026-12-29",
+        "title": "消息称某系列机型将走向阔直板方案设计，网友猜测为小米 MIX",
+        "summary": "博主 @数码闲聊站 刚刚发文，爆料了某个系列机型的走势为：全面屏 → 屏下摄像头 → 小折叠 → 阔直板。博主并未提及该系列机型的归属，评论区有网友猜测是小米 MIX。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/484.htm"
+        "link": "https://www.ithome.com/1/049/149.htm"
     },
     {
         "id": "news-002",
         "category": "xiaomi",
-        "date": "2026-12-28",
-        "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
-        "summary": "今日，@小米对讲机 发布新品预热海报，宣布一款手机专属设备将于 12 月 30 日上午 10 点开启众筹预约。从官方公布的产品外观及功能来看，新品或为无线领夹麦克风类产品。",
+        "date": "2026-12-29",
+        "title": "vivo Pad6 平板开启预约：475g 轻薄机身，号称“比你现在手上那瓶矿泉水还轻”",
+        "summary": "vivo Pad6 平板电脑现已在各大电商平台开启预约，价格暂未公布，现阶段预约可享价值 179 元一年碎屏宝、价值 199 元智能双面夹等。该产品主打笔记、学习体验，机身重量为 475g。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/454.htm"
+        "link": "https://www.ithome.com/1/049/076.htm"
     },
     {
         "id": "news-003",
         "category": "xiaomi",
-        "date": "2026-12-28",
-        "title": "OPPO 钱包优行卡 · 北京互通卡上线：畅行全国公交地铁，免开卡费、无需充值",
-        "summary": "OPPO 钱包优行卡 · 北京互通卡现已正式上线，免开卡费、无需充值，用户使用支付宝签约开通后，即可使用一张卡畅行全国公交地铁，并领取蚂蚁森林能量。",
+        "date": "2026-12-29",
+        "title": "传西山居开启较大幅度裁员，CEO 郭炜炜已在此前离职",
+        "summary": "近日有传闻称西山居公司整体开启较大幅度人员优化，部分已经谈好赔偿，还有一部分人在谈赔偿方案。西山居元老级人物、《剑网 3》系列制作人郭炜炜今年 8 月在微博宣布离职，他在文中感谢了金山软件董事长雷军、西山居游戏及董事会给予的机会。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/449.htm"
+        "link": "https://www.ithome.com/1/049/062.htm"
     },
     {
         "id": "news-004",
         "category": "ai",
-        "date": "2026-12-28",
-        "title": "AI 大模型周榜：OpenAI GPT-6.3 Astra 登顶双榜，字节 Seedance 2.6 视频榜首秀第 2",
-        "summary": "Arena（arena.ai）平台第 52 周（2026 年 12 月 21 日 ~12 月 27 日）大模型榜单已更新。",
+        "date": "2026-12-29",
+        "title": "马斯克：特斯拉 Cybercab 将迎来多项小改进，包括加装上下车扶手",
+        "summary": "对于一台车身低矮的双座自动驾驶出租车来说，Cybercab 上下车并非对所有人都轻松方便。特斯拉 Cybercab 工程负责人埃里克 · 厄尔利（Eric Earley）证实，该车即将配备辅助上下车的扶手，目前研发已进入收尾阶段。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/501.htm"
+        "link": "https://www.ithome.com/1/049/171.htm"
     },
     {
         "id": "news-005",
         "category": "ai",
-        "date": "2026-12-28",
-        "title": "机械革命预热旗舰轻薄游戏本，搭载 GeForce RTX 5090 笔记本电脑 GPU",
-        "summary": "继此前展示的集成尾灯的游戏本后，机械革命 (Mechrevo) 近日接连对即将在 CES 2027 上公布的 PC 新品进行预热。",
+        "date": "2026-12-29",
+        "title": "就差高刷屏：消息称苹果 iPhone 18e 模具升级，或增设相机控制按钮",
+        "summary": "博主 @数码闲聊站 今日发文，爆料了 iPhone Air 2、iPhone 18 标准版和 iPhone 18e 的部分信息。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/509.htm"
+        "link": "https://www.ithome.com/1/049/170.htm"
     },
     {
         "id": "news-006",
         "category": "ai",
-        "date": "2026-12-28",
-        "title": "魅族 AI 小方块官宣搭载 Flyme AIOS：支持全新 AI 交互体验，定档 1 月 6 日发布",
-        "summary": "魅族科技官方刚刚最新宣布，魅族 AI 小方块将搭载 Flyme AIOS 系统，支持全新的 AI 交互体验。根魅族 AI 小方块的定位是“手机之外的第二随身设备”：正面配备 4 英寸四边等宽小方屏，背面采用 Unibody 一体式设计。",
+        "date": "2026-12-29",
+        "title": "公安部刑侦局：银企直联遭 AI 攻击，请企事业单位立即排查安全风险",
+        "summary": "公安部刑侦局官方微信公众号今日发布《银企直联遭 AI 攻击，请企事业单位立即排查安全风险》一文。IT之家附全文内容如下：近日，网络黑客借助 AI 攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵，已有企业账户资金被盗。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/499.htm"
+        "link": "https://www.ithome.com/1/049/169.htm"
     },
     {
         "id": "news-007",
         "category": "display",
-        "date": "2026-12-28",
-        "title": "酷派阔直板手机第二代将至：尺寸增大至 7.X 英寸，依旧采用 LCD 屏",
-        "summary": "酷派阔直板手机第二代将至。这一代的阔直板手机屏幕由前代的 6.38 英寸扩大至了 7.X 英寸。",
+        "date": "2026-12-29",
+        "title": "哪吒汽车关联公司等新增被执行人信息，执行标的 1.1 亿余元人民币",
+        "summary": "中国执行信息公开网显示，哪吒汽车关联公司合众新能源汽车股份有限公司等近日新增一则被执行人信息，执行标的 1.1 亿余元人民币，执行法院为南宁市青秀区人民法院。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/506.htm"
+        "link": "https://www.ithome.com/1/049/103.htm"
     },
     {
         "id": "news-008",
         "category": "display",
-        "date": "2026-12-28",
-        "title": "1/1.1 英寸，三星发布 ISOCELL HPU 2 亿像素 CMOS",
-        "summary": "三星半导体在其官网上线了全新 2 亿像素旗舰移动图像传感器 ISOCELL HPU，目前该产品已处于量产状态。",
+        "date": "2026-12-29",
+        "title": "消息称苹果批准三星显示 M17 OLED 材料，将用于 iPhone 20 周年款",
+        "summary": "业内苹果已确认批准三星显示用于 iPhone 20 周年款机型的下一代 OLED 材料套装“M17”，该材料套装最大的特点是在绿色发光层引入了磷光敏化荧光（PSF）技术，以进一步提升色域表现。",
         "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/504.htm"
-    },
-    {
-        "id": "news-009",
-        "category": "display",
-        "date": "2026-12-28",
-        "title": "华硕 ROG 降临 TWS II OLED 游戏耳机曝光，充电盒集成屏幕",
-        "summary": "X 平台人士 Evan Blass (@_evanblass_) 北京时间今日下午曝光了华硕 ROG 降临 TWS II OLED 真无线游戏耳机 (ROG Cetra True Wireless II OLED) 的外观设计。",
-        "source": "IT之家",
-        "link": "https://www.ithome.com/1/048/489.htm"
+        "link": "https://www.ithome.com/1/049/089.htm"
     }
 ]
 };
